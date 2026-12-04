@@ -65,6 +65,7 @@ if __name__ == "__main__":
 
     print("\n----- Задача C -----")
     cables = [4, 3, 2, 6]
+    print("Кабели:", cables)
     print("Минимальная стоимость соединений:", min_cost_connect(cables))
 
     print("\n----- Задача D -----")
