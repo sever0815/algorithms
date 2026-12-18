@@ -1,3 +1,4 @@
+# Двоичная куча
 class BinaryHeap:
 
     def __init__(self, items=None):
@@ -91,7 +92,7 @@ def _merge_nodes(a, b):
     a.dist = _dist(a.right) + 1
     return a
 
-
+# Левосторонняя куча
 class LeftistHeap:
 
     def __init__(self, items=None):
